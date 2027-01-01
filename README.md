@@ -1,4 +1,4 @@
-![Manmeet Singh Manchanda • Applied Machine Learning • Thapar CSE 2029](./signal-banner.svg)
+![Manmeet Singh Manchanda • Applied Machine Learning • Thapar CSE 2029](./signal-banner.svg?v=2)
 
 <p align="center"><a href="https://www.linkedin.com/in/manmeet-singh-manchanda-7b395a37b/"><b>Connect on LinkedIn</b></a>　·　<a href="https://github.com/manmeetmanchanda10016?tab=repositories"><b>Browse all repositories</b></a></p>
 
