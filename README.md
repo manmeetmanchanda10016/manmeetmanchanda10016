@@ -1,79 +1,50 @@
 ![Manmeet Singh Manchanda • Applied Machine Learning • Thapar CSE 2029](./signal-banner.svg)
 
-<p align="center">
-<a href="https://neuroconvolve-r9ipjwho4ympdk2mnvwffc.streamlit.app/"><img height="34" alt="Play with signals" src="https://img.shields.io/badge/Play_with_signals-087F82?style=for-the-badge" /></a>
-<a href="https://bank-retention-analytics-gzb5iewla5kszmfappqpl36.streamlit.app/"><img height="34" alt="Predict churn" src="https://img.shields.io/badge/Predict_churn-7146CF?style=for-the-badge" /></a>
-<a href="https://quantumshield-9tbjpspgrjxfo5xgr4appiw.streamlit.app/"><img height="34" alt="Test QuantumShield" src="https://img.shields.io/badge/Test_QuantumShield-BF356F?style=for-the-badge" /></a>
-</p>
+I’m a computer science student at Thapar working on applied machine learning and scientific computing. I’m particularly interested in how well neural networks reproduce the behavior of physical systems.
 
-I’m Manmeet. I build ML tools that let you change the inputs and see what a model gets right, where it struggles, and why.
-
-## Pick an experiment
+## Selected projects
 
 <details>
-<summary><b>🟢  NeuroConvolve  ·  Can a neural network learn convolution?</b></summary>
+<summary><b>🟢  NeuroConvolve  ·  Signal processing</b></summary>
 
-[Launch the signal lab](https://neuroconvolve-r9ipjwho4ympdk2mnvwffc.streamlit.app/) · [View code](https://github.com/manmeetmanchanda10016/NeuroConvolve)
+I built a PyTorch model to approximate convolution and a visualization that compares its predictions with numerical integration across four signal types.
 
-Start with two Gaussian signals. Switch one to a square wave and compare the PyTorch prediction with the numerically computed curve. Where do they diverge most?
+[View repository](https://github.com/manmeetmanchanda10016/NeuroConvolve)
 
 </details>
 
 <details>
-<summary><b>🟣  Bank Retention  ·  What changes a customer’s churn risk?</b></summary>
+<summary><b>🟣  Bank Retention Analytics  ·  Customer churn prediction</b></summary>
 
-[Open the dashboard](https://bank-retention-analytics-gzb5iewla5kszmfappqpl36.streamlit.app/) · [View code](https://github.com/manmeetmanchanda10016/bank-retention-analytics)
+I developed a dashboard that groups customers by predicted churn risk and pairs each risk tier with a retention strategy.
 
-Compare two customer profiles that differ only in activity status. Does the risk tier change? Check which retention action the dashboard recommends.
-
-</details>
-
-<details>
-<summary><b>🔴  QuantumShield  ·  Can a quantum circuit spot unusual traffic?</b></summary>
-
-[Try the classifier](https://quantumshield-9tbjpspgrjxfo5xgr4appiw.streamlit.app/) · [View code](https://github.com/manmeetmanchanda10016/QuantumShield)
-
-Follow a network record through an eight-qubit circuit and a classical neural network. The model learns to distinguish normal traffic from potential intrusions on UNSW-NB15.
+[View repository](https://github.com/manmeetmanchanda10016/bank-retention-analytics)
 
 </details>
 
 <details>
-<summary><b>🔵  SciDetect  ·  Which specialty fits a clinical note?</b></summary>
+<summary><b>🔴  QuantumShield  ·  Network intrusion detection</b></summary>
 
-[Explore the NLP pipeline](https://github.com/manmeetmanchanda10016/SciDetect)
+I combined an eight-qubit variational circuit with a classical neural network to classify network traffic using the UNSW-NB15 dataset.
 
-How much can a model learn from word choice alone? SciDetect weights terms using TF-IDF and passes them to a linear support vector machine to predict the medical specialty.
-
-</details>
-
-## Quick challenge
-
-Convolve two identical rectangular pulses. **What shape do you get?** Open a choice to check your answer.
-
-<details>
-<summary><b>A　▰　Another rectangle</b></summary>
-
-Try sliding one pulse across the other. The amount of overlap changes as you slide, so the result can’t stay flat.
+[View repository](https://github.com/manmeetmanchanda10016/QuantumShield)
 
 </details>
 
 <details>
-<summary><b>B　▲　A triangle</b></summary>
+<summary><b>🔵  SciDetect  ·  Clinical natural language processing</b></summary>
 
-**Exactly.** The overlap grows at a constant rate until the pulses line up, then shrinks at the same rate. That gives you the two straight sides of a triangle.
+I compared text classification methods for identifying medical specialties from clinical transcripts. The final classifier uses TF-IDF features and a linear support vector machine.
 
-</details>
-
-<details>
-<summary><b>C　∩　A smooth bell curve</b></summary>
-
-Close in spirit. Repeated convolution of many rectangular pulses approaches a bell shape after rescaling. With just two, the peak still has a sharp corner.
+[View repository](https://github.com/manmeetmanchanda10016/SciDetect)
 
 </details>
 
-## On my workbench
+## Current research
 
-**NeuroTwin** · Can a model predict a wave’s shape but get its energy loss wrong? I’m testing Fourier neural operators on the 1D Burgers’ equation and measuring both errors.
+**NeuroTwin** · I’m evaluating Fourier neural operators on the one-dimensional Burgers’ equation. I measure both the error in the predicted wave shape and how accurately the model captures energy loss over time.
+
+## Technical toolkit
 
 <p align="center"><img src="https://skillicons.dev/icons?i=python,cpp,pytorch,sklearn,git,github,vscode&amp;theme=dark" alt="Python, C++, PyTorch, scikit-learn, Git, GitHub and VS Code" /></p>
 
