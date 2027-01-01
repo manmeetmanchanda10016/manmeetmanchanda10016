@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Manmeet Singh Manchanda, applied machine learning">
+<defs>
+<linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#08142c"/><stop offset=".65" stop-color="#18143c"/><stop offset="1" stop-color="#401452"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#57f6db"/><stop offset=".5" stop-color="#77adff"/><stop offset="1" stop-color="#ec90ff"/></linearGradient>
+<linearGradient id="pulse"><stop stop-color="#40ffe0" stop-opacity="0"/><stop offset=".24" stop-color="#40ffe0"/><stop offset=".52" stop-color="#8e97ff"/><stop offset=".78" stop-color="#ff68ce"/><stop offset="1" stop-color="#ffbb68"/></linearGradient>
+<pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.3" fill="#b6c8ff" opacity=".18"/></pattern>
+<clipPath id="edge"><rect width="1200" height="330" rx="26"/></clipPath>
+<style>@keyframes drift{to{transform:translateY(22px)}}.wave{animation:drift 3.5s ease-in-out infinite alternate}@media(prefers-reduced-motion:reduce){.wave{animation:none}}</style>
+</defs>
+<g clip-path="url(#edge)"><rect width="1200" height="330" fill="url(#bg)"/><rect x="610" width="590" height="330" fill="url(#dots)"/>
+<g fill="none" stroke="url(#pulse)" stroke-width="2">
+<path class="wave" style="animation-delay:-0.00s" d="M550 215 C710 210 735 40 840 140 S980 -140 1080 118 S1200 92 1280 135"/>
+<path class="wave" style="animation-delay:-0.12s" d="M550 218 C710 206 735 49 840 144 S980 -124 1080 122 S1200 88 1280 135"/>
+<path class="wave" style="animation-delay:-0.24s" d="M550 221 C710 202 735 58 840 148 S980 -108 1080 126 S1200 84 1280 135"/>
+<path class="wave" style="animation-delay:-0.36s" d="M550 224 C710 198 735 67 840 152 S980 -92 1080 130 S1200 80 1280 135"/>
+<path class="wave" style="animation-delay:-0.48s" d="M550 227 C710 194 735 76 840 156 S980 -76 1080 134 S1200 76 1280 135"/>
+<path class="wave" style="animation-delay:-0.60s" d="M550 230 C710 190 735 85 840 160 S980 -60 1080 138 S1200 72 1280 135"/>
+<path class="wave" style="animation-delay:-0.72s" d="M550 233 C710 186 735 94 840 164 S980 -44 1080 142 S1200 68 1280 135"/>
+<path class="wave" style="animation-delay:-0.84s" d="M550 236 C710 182 735 103 840 168 S980 -28 1080 146 S1200 64 1280 135"/>
+<path class="wave" style="animation-delay:-0.96s" d="M550 239 C710 178 735 112 840 172 S980 -12 1080 150 S1200 60 1280 135"/>
+<path class="wave" style="animation-delay:-1.08s" d="M550 242 C710 174 735 121 840 176 S980 4 1080 154 S1200 56 1280 135"/>
+<path class="wave" style="animation-delay:-1.20s" d="M550 245 C710 170 735 130 840 180 S980 20 1080 158 S1200 52 1280 135"/>
+<path class="wave" style="animation-delay:-1.32s" d="M550 248 C710 166 735 139 840 184 S980 36 1080 162 S1200 48 1280 135"/>
+<path class="wave" style="animation-delay:-1.44s" d="M550 251 C710 162 735 148 840 188 S980 52 1080 166 S1200 44 1280 135"/>
+<path class="wave" style="animation-delay:-1.56s" d="M550 254 C710 158 735 157 840 192 S980 68 1080 170 S1200 40 1280 135"/>
+<path class="wave" style="animation-delay:-1.68s" d="M550 257 C710 154 735 166 840 196 S980 84 1080 174 S1200 36 1280 135"/>
+<path class="wave" style="animation-delay:-1.80s" d="M550 260 C710 150 735 175 840 200 S980 100 1080 178 S1200 32 1280 135"/>
+<path class="wave" style="animation-delay:-1.92s" d="M550 263 C710 146 735 184 840 204 S980 116 1080 182 S1200 28 1280 135"/>
+<path class="wave" style="animation-delay:-2.04s" d="M550 266 C710 142 735 193 840 208 S980 132 1080 186 S1200 24 1280 135"/>
+<path class="wave" style="animation-delay:-2.16s" d="M550 269 C710 138 735 202 840 212 S980 148 1080 190 S1200 20 1280 135"/>
+<path class="wave" style="animation-delay:-2.28s" d="M550 272 C710 134 735 211 840 216 S980 164 1080 194 S1200 16 1280 135"/>
+<path class="wave" style="animation-delay:-2.40s" d="M550 275 C710 130 735 220 840 220 S980 180 1080 198 S1200 12 1280 135"/>
+<path class="wave" style="animation-delay:-2.52s" d="M550 278 C710 126 735 229 840 224 S980 196 1080 202 S1200 8 1280 135"/>
+<path class="wave" style="animation-delay:-2.64s" d="M550 281 C710 122 735 238 840 228 S980 212 1080 206 S1200 4 1280 135"/>
+<path class="wave" style="animation-delay:-2.76s" d="M550 284 C710 118 735 247 840 232 S980 228 1080 210 S1200 0 1280 135"/>
+<path class="wave" style="animation-delay:-2.88s" d="M550 287 C710 114 735 256 840 236 S980 244 1080 214 S1200 -4 1280 135"/>
+<path class="wave" style="animation-delay:-3.00s" d="M550 290 C710 110 735 265 840 240 S980 260 1080 218 S1200 -8 1280 135"/>
+<path class="wave" style="animation-delay:-3.12s" d="M550 293 C710 106 735 274 840 244 S980 276 1080 222 S1200 -12 1280 135"/>
+<path class="wave" style="animation-delay:-3.24s" d="M550 296 C710 102 735 283 840 248 S980 292 1080 226 S1200 -16 1280 135"/>
+<path class="wave" style="animation-delay:-3.36s" d="M550 299 C710 98 735 292 840 252 S980 308 1080 230 S1200 -20 1280 135"/>
+</g><g font-family="Arial, sans-serif" font-weight="700" fill="#f5f8ff">
+<circle cx="64" cy="54" r="7" fill="#54f6d0"/><text x="85" y="61" font-size="20" letter-spacing="3" fill="#80fbe0">APPLIED MACHINE LEARNING</text>
+<text x="53" y="143" font-size="76" letter-spacing="-3">Manmeet Singh</text><text x="53" y="222" font-size="78" letter-spacing="-3" fill="url(#ink)">Manchanda</text>
+<text x="58" y="284" font-size="25" font-weight="400" fill="#c8d8fa">Thapar CSE  ·  Class of 2029</text></g></g></svg>
