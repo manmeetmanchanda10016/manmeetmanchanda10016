@@ -2,7 +2,7 @@
 
 I’m a computer science student at Thapar working on applied machine learning and scientific computing. I’m particularly interested in how well neural networks reproduce the behavior of physical systems.
 
-## Selected projects
+## Applied Machine Learning Projects
 
 <details>
 <summary><b>🟢  NeuroConvolve  ·  Signal processing</b></summary>
@@ -40,7 +40,7 @@ I compared text classification methods for identifying medical specialties from 
 
 </details>
 
-## Current research
+## Scientific Machine Learning
 
 **NeuroTwin** · I’m evaluating Fourier neural operators on the one-dimensional Burgers’ equation. I measure both the error in the predicted wave shape and how accurately the model captures energy loss over time.
 
